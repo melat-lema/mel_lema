@@ -27,7 +27,7 @@ const Projects = () => {
       title: "Herbal Medication Mobile App",
       description: "Cross-platform Android app connecting users with traditional healers, featuring secure auth, real-time chat, multi-language support, payment system and a searchable herbal medicine database",
       type: "mobile",
-      tags: ["Next.js", "Node.js", "MongoDB", "Chapa"],
+      tags: ["Java", "Firebase", "Android studio", "XML"],
       projectType: "Android App",
       featured: true,
       github: "https://github.com/melat-lema",
