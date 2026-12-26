@@ -85,21 +85,24 @@ const About = () => {
       {/* Right Side - Text */}
       <div className="w-full md:w-1/2 space-y-6 ">
         <div className="space-y-4 text-sm md:text-base max-w-2xl">
-          <p>
-  Hello! I’m Melat Lema, a full-stack developer specializing in building modern, responsive web applications with <strong>React, Node.js, and robust backend technologies</strong>. I’m passionate about crafting intuitive user interfaces and seamless user experiences.
+        <p>
+  Hello, I’m Melat. <strong>What I bring to the table</strong> is the ability to look at a problem from several sides: the software people use, the network it runs on and the data it produces.
 </p>
-<p>
-  My focus is on making web development faster, efficient, and accessible. I enjoy creating dynamic frontend components, managing APIs and databases, and building scalable backend solutions to deliver robust and user-friendly applications.
-</p>
+<ul className="space-y-3 list-disc pl-5">
+  <li><strong>I turn ideas into working products,</strong> from the screen people see to the logic and data behind it.</li>
+  <li><strong>I cut down repetitive work</strong> by building AI-powered automations.</li>
+  <li><strong>I help people make decisions</strong> by turning raw data into clear reports and dashboards.</li>
+  <li><strong>I understand what keeps systems connected,</strong> and I can troubleshoot when they aren’t.</li>
+</ul>
 <blockquote className="border-l-4 border-[#00C4FF] pl-4 mt-6 italic text-sm md:text-base">
-  I’m a lifelong learner and innovator, driven by a desire to contribute to the developer community with tools and ideas that make development easier and impactful. I strive to push the boundaries of modern web development to empower developers worldwide.
+  I learn fast, work carefully and care about building things people can actually use.
 </blockquote>
 
           <div className="mt-6">
             <p className="font-medium text-sm md:text-base">Melat Lema, </p>
             <div className="flex items-center gap-2 mt-2">
              
-             <span className="text-[#00FF9D] text-sm md:text-base">Software Developer & Computer Engineer</span>
+             <span className="text-[#00FF9D] text-sm md:text-base">Computer Engineer</span>
 
             </div>
           </div>

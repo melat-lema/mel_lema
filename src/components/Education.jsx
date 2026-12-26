@@ -12,13 +12,13 @@ const Education = () => {
       id: 1,
       title: "BSc in Electrical and Computer Engineering",
       school: "Hawassa University",
-      status: "Graduated",
+      status: "Graduated [2025]",
       description: "Comprehensive computer engineering education with focus on software development, algorithms, embedded system, circuit design and system design. Participated in various projects and internships to gain practical experience.",
       achievements: [
         { icon: <FaAward className="text-cyan-400 text-xs" />, label: "CGPA: 3.79/4.0" },
         { icon: <FaAward className="text-cyan-400 text-xs" />, label: "Dean's List: 8 semesters" },
       ],
-      subjects: ['Electrical Enginerring', "Software Engineering", "Data Structures", "Algorithms", "Database Systems", "Web Development", 'Embedded Systems', 'Digital Logic Design', 'Computer Architecture', 'Operating Systems', 'Networks', 'Signal Processing'],
+      subjects: ['Electrical Engineering', "Software Engineering", "Data Structures", "Algorithms", "Database Systems", "Web Development", 'Embedded Systems', 'Digital Logic Design', 'Computer Architecture', 'Operating Systems', 'Networks', 'Signal Processing'],
     },
     {
       id: 2,
@@ -59,7 +59,7 @@ const Education = () => {
   ];
 
   return (
-    <div className="relative bg-[#0A0A12] flex flex-col items-center justify-center min-h-screen mt-32" >
+    <div className="relative bg-[#0A0A12] flex flex-col items-center justify-center min-h-screen mt-4 md:mt-28" >
       {/* Header */}
       <div className="text-center mb-12 px-4">
         <h1 className="text-4xl md:text-5xl font-bold bg-gradient-to-r from-blue-400 via-purple-400 to-cyan-400 bg-clip-text text-transparent">

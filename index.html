@@ -2,12 +2,40 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link id="favicon" rel="icon" type="image/svg+xml" />
     <title>Melat Lema</title>
   </head>
   <body>
     <div id="root"></div>
+    <script>
+      const avatar = (blink) => {
+        const eyes = blink
+          ? '<path d="M22 37q3 2 6 0M36 37q3 2 6 0" stroke="#2b1a12" stroke-width="2" fill="none" stroke-linecap="round"/>'
+          : '<circle cx="25" cy="37" r="2.6" fill="#2b1a12"/><circle cx="39" cy="37" r="2.6" fill="#2b1a12"/>';
+        const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+          <g fill="#3b2418">
+            <circle cx="32" cy="29" r="23"/><circle cx="15" cy="17" r="10"/><circle cx="26" cy="11" r="10"/>
+            <circle cx="40" cy="11" r="10"/><circle cx="50" cy="18" r="10"/><circle cx="11" cy="30" r="10"/>
+            <circle cx="53" cy="30" r="10"/><circle cx="13" cy="42" r="8"/><circle cx="51" cy="42" r="8"/>
+          </g>
+          <ellipse cx="32" cy="39" rx="15" ry="18" fill="#f1c6a0"/>
+          <g fill="#3b2418"><circle cx="22" cy="24" r="6"/><circle cx="32" cy="22" r="7"/><circle cx="42" cy="24" r="6"/></g>
+          ${eyes}
+          <g fill="#e8988a" opacity=".6"><circle cx="22" cy="44" r="3"/><circle cx="42" cy="44" r="3"/></g>
+          <path d="M27 47q5 5 10 0" stroke="#a4453f" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+          <g fill="none" stroke="#00C4FF" stroke-width="2"><circle cx="16" cy="48" r="4"/><circle cx="48" cy="48" r="4"/></g>
+        </svg>`;
+        return 'data:image/svg+xml,' + encodeURIComponent(svg);
+      };
+
+      const icon = document.getElementById('favicon');
+      icon.href = avatar(false);
+      setInterval(() => {
+        icon.href = avatar(true);
+        setTimeout(() => { icon.href = avatar(false); }, 200);
+      }, 3000);
+    </script>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

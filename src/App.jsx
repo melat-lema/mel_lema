@@ -11,7 +11,7 @@ import Contact from './components/Contact';
 function App() {
   return (
    
-      <div className="overflow-x-hidden">
+      <div className="overflow-x-hidden pb-20 md:pb-0">
         <Navbar />
         <div className="h-20 md:hidden"></div> {/* Mobile spacer */}
         <Routes>

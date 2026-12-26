@@ -82,8 +82,9 @@ const Navbar = () => {
           className="flex items-center justify-between px-4 py-3 border-b-2 border-[#00C4FF]"
           style={{ background: "#0A0A12" }}
         >
-          <h1 className="text-white font-semibold text-lg">Portfolio</h1>
-          <button
+<Link to="/" onClick={() => setIsOpen(false)} className="text-white font-semibold text-lg">
+  Melat Lema
+</Link>          <button
             onClick={() => setIsOpen(!isOpen)}
             className="text-white focus:outline-none"
           >
@@ -134,8 +135,32 @@ const Navbar = () => {
         </div>
 
         {/* Add space below mobile navbar */}
-        <div className="h-16 bg-[#0A0A12]"></div>
+        <div className="h-12 bg-[#0A0A12]"></div>
       </nav>
+      {/* BOTTOM TABS: phones only */}
+<nav
+  className="fixed bottom-0 left-0 w-full z-50 md:hidden flex justify-around py-2"
+  style={{ background: '#0A0A12', borderTop: '1px solid #00C4FF', paddingBottom: 'calc(8px + env(safe-area-inset-bottom, 0px))' }}
+>
+  {navItems
+    .filter((item) => ['Home', 'Experience', 'Projects', 'Contact'].includes(item.name))
+    .map((item) => {
+      const isActive = item.path === location.pathname;
+      return (
+        <Link
+          key={item.name}
+          to={item.path}
+          onClick={() => { setIsOpen(false); window.scrollTo(0, 0); }}
+          className="flex flex-col items-center gap-1 text-xs px-3 py-1"
+          style={{ color: isActive ? '#00C4FF' : '#cbd5e1' }}
+          aria-current={isActive ? 'page' : undefined}
+        >
+          {item.icon}
+          {item.name}
+        </Link>
+      );
+    })}
+</nav>
     </>
   );
 };

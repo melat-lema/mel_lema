@@ -9,7 +9,7 @@ import {
 
 const Contact = () => {
   return (
-    <div className="relative min-h-screen bg-[#0A0A12] flex flex-col items-center justify-center mt-16">
+    <div className="relative min-h-screen bg-[#0A0A12] flex flex-col items-center justify-center mt-4 md:mt-12">
       {/* Header */}
       <div className="text-center mb-8 px-4">
         <h1 className="text-4xl md:text-5xl font-bold text-blue-400">Get in Touch</h1>
@@ -27,7 +27,7 @@ const Contact = () => {
               </div>
               <div>
                 <h3 className="text-sm font-medium text-gray-400">Email</h3>
-                <p className="text-white">melatlema21@gmail.com</p>
+                <a href="mailto:melatlema21@gmail.com" className="text-white hover:underline">melatlema21@gmail.com</a>
               </div>
             </div>
 
@@ -47,7 +47,7 @@ const Contact = () => {
               </div>
               <div>
                 <h3 className="text-sm font-medium text-gray-400">Phone</h3>
-                <p className="text-white">+251-924-43-25-92</p>
+                <a href="tel:+251924432592" className="text-white hover:underline">+251-924-43-25-92</a>
               </div>
             </div>
 
@@ -58,7 +58,7 @@ const Contact = () => {
               <div>
                 <h3 className="text-sm font-medium text-gray-400">LinkedIn</h3>
                 <a href="https://www.linkedin.com/in/melat-lema-1043572b6/" target="_blank" rel="noopener noreferrer" className="text-white hover:underline">
-                  linkedin.com/in/melat-lema-1043572b6
+                 Melat Lema on LinkedIn
                 </a>
               </div>
             </div>
